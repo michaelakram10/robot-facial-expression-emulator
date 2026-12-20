@@ -1,0 +1,7 @@
+opencv-python>=4.8,<5
+mediapipe==0.10.18
+numpy>=1.24,<2.0
+pyserial>=3.5
+matplotlib>=3.7
+scipy>=1.10
+sounddevice>=0.4

@@ -1,0 +1,27 @@
+# secrets and local tool settings
+.env
+.env.*
+.mcp.json
+opencode.jsonc
+.opencode/
+.claude/
+.vscode/
+
+# personal face-training data
+face_profile.json
+
+# generated files
+__pycache__/
+slprj/
+*.slxc
+*.autosave
+*.asv
+*.log
+hw_mock_log.txt
+mobile/robot_head_app/build/
+mobile/robot_head_app/.dart_tool/
+~$*
+
+# large CAD source files, kept on this PC only (too heavy to upload)
+cad/fully-assembled-head.step
+cad/animatronic-robot-head.pdf
