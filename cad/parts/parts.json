@@ -1,0 +1,2909 @@
+[
+ {
+  "index": 0,
+  "file": "000_gear_left_1.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "servo gripper:1",
+   "gear_left:1"
+  ],
+  "product": "gear_left",
+  "bbox_mm": [
+   -40.67386446033458,
+   -69.57856862110317,
+   -6.231884138881592,
+   0.7873345548534433,
+   -44.25363237439169,
+   -2.2318837824376967
+  ],
+  "color": [
+   0.01,
+   0.01,
+   0.01
+  ]
+ },
+ {
+  "index": 1,
+  "file": "001_jaw_left_1.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "servo gripper:1",
+   "jaw_left:1"
+  ],
+  "product": "jaw_left",
+  "bbox_mm": [
+   -40.68222053130029,
+   -109.86429913558658,
+   -38.68655137127681,
+   -13.861040198640254,
+   -64.5702106265527,
+   -6.223526579734799
+  ],
+  "color": [
+   0.784,
+   0.591,
+   0.342
+  ]
+ },
+ {
+  "index": 2,
+  "file": "002_gear_right_1.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "servo gripper:1",
+   "gear_right:1"
+  ],
+  "product": "gear_right",
+  "bbox_mm": [
+   -0.38376035772899314,
+   -68.04451151158683,
+   -6.231884139787459,
+   41.67602116962068,
+   -44.25075072808884,
+   -2.2318837821629915
+  ],
+  "color": [
+   0.025,
+   0.025,
+   0.025
+  ]
+ },
+ {
+  "index": 3,
+  "file": "003_base_plate_1.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "servo gripper:1",
+   "base_plate:1"
+  ],
+  "product": "base_plate",
+  "bbox_mm": [
+   -25.005635203829325,
+   -79.28139238520221,
+   -15.231884003319507,
+   24.998600245516762,
+   -32.9988828259145,
+   -6.231883803319419
+  ],
+  "color": [
+   0.01,
+   0.01,
+   0.01
+  ]
+ },
+ {
+  "index": 4,
+  "file": "004_arm_left_1.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "servo gripper:1",
+   "arm_left:1"
+  ],
+  "product": "arm_left",
+  "bbox_mm": [
+   -36.35820047185187,
+   -90.48451438801759,
+   -6.231884003319499,
+   -1.9999990230871354,
+   -72.7528182887201,
+   -2.231883803319494
+  ],
+  "color": [
+   0.01,
+   0.01,
+   0.01
+  ]
+ },
+ {
+  "index": 5,
+  "file": "005_arm_right_1.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "servo gripper:1",
+   "arm_right:1"
+  ],
+  "product": "arm_right",
+  "bbox_mm": [
+   2.0000008698084937,
+   -88.5735836036846,
+   -6.231884003319505,
+   37.114533203223736,
+   -72.75161790103746,
+   -2.2318838033194988
+  ],
+  "color": [
+   0.01,
+   0.01,
+   0.01
+  ]
+ },
+ {
+  "index": 6,
+  "file": "006_jaw_left_v15_Mirror_1.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "servo gripper:1",
+   "jaw_left v15(Mirror):1"
+  ],
+  "product": "jaw_left v15(Mirror)",
+  "bbox_mm": [
+   17.674210724087793,
+   -109.48616394458061,
+   -38.686551371276806,
+   41.684378191504656,
+   -63.036153655756834,
+   -6.2235265797347985
+  ],
+  "color": [
+   0.784,
+   0.591,
+   0.342
+  ]
+ },
+ {
+  "index": 8,
+  "file": "008_MeshBody2_1.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Simplified_teeth:2",
+   "MeshBody2:1"
+  ],
+  "product": "MeshBody2",
+  "bbox_mm": [
+   -33.81066933993588,
+   -117.49665731813079,
+   -31.690653488200798,
+   33.31066933993591,
+   -68.7475622867841,
+   -13.496346527084109
+  ],
+  "color": [
+   0.922,
+   0.922,
+   0.896
+  ]
+ },
+ {
+  "index": 9,
+  "file": "009_MeshBody1_2_1.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Simplified_teeth:2",
+   "MeshBody1 (2):1"
+  ],
+  "product": "MeshBody1 (2)",
+  "bbox_mm": [
+   -34.01605719577917,
+   -115.0070992922546,
+   -45.25464681840764,
+   33.488863685040755,
+   -77.7705275689089,
+   -22.260447165783162
+  ],
+  "color": [
+   0.922,
+   0.922,
+   0.896
+  ]
+ },
+ {
+  "index": 10,
+  "file": "010_Hexagon_Socket_Head_Cap_Screw_DIN_912_M3_x_0_5_x_10_Steel_4_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain:1"
+  ],
+  "product": "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain",
+  "bbox_mm": [
+   -2.9765786508041012,
+   -93.97658000680975,
+   82.7248419126079,
+   2.976578650804022,
+   -88.02342270520164,
+   95.72484211260789
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 11,
+  "file": "011_Hexagon_Socket_Head_Cap_Screw_DIN_912_M3_x_0_5_x_10_Steel_4_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain:2"
+  ],
+  "product": "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain",
+  "bbox_mm": [
+   41.71904303358979,
+   -16.020989655521262,
+   83.7248419126079,
+   47.67220033519792,
+   -10.067832353913138,
+   96.72484211260789
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 12,
+  "file": "012_Hexagon_Socket_Head_Cap_Screw_DIN_912_M3_x_0_5_x_10_Steel_4_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain:3"
+  ],
+  "product": "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain",
+  "bbox_mm": [
+   -47.672200335198006,
+   -44.488074100978864,
+   83.7248419126079,
+   -41.71904303358988,
+   -38.534916799370734,
+   96.72484211260789
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 13,
+  "file": "013_Hexagon_Socket_Head_Cap_Screw_DIN_912_M3_x_0_5_x_10_Steel_4_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain:4"
+  ],
+  "product": "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain",
+  "bbox_mm": [
+   -47.672200335198006,
+   -16.020989655521362,
+   83.7248419126079,
+   -41.71904303358988,
+   -10.06783235391324,
+   96.72484211260789
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 14,
+  "file": "014_Hexagon_Socket_Head_Cap_Screw_DIN_912_M3_x_0_5_x_10_Steel_4_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain:5"
+  ],
+  "product": "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain",
+  "bbox_mm": [
+   41.71904303358979,
+   -44.488074100978864,
+   83.7248419126079,
+   47.67220033519792,
+   -38.534916799370734,
+   96.72484211260789
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 15,
+  "file": "015_Hexagon_Socket_Head_Cap_Screw_DIN_912_M3_x_0_5_x_10_Steel_4_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain:6"
+  ],
+  "product": "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain",
+  "bbox_mm": [
+   -11.976578784914551,
+   -30.976579068036564,
+   84.7248419126079,
+   -6.023421483306428,
+   -25.023421766428434,
+   97.72484211260789
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 16,
+  "file": "016_Hexagon_Socket_Head_Cap_Screw_DIN_912_M3_x_0_5_x_10_Steel_4_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain:7"
+  ],
+  "product": "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain",
+  "bbox_mm": [
+   -11.976578784914551,
+   -44.97657927665286,
+   84.7248419126079,
+   -6.023421483306428,
+   -39.023421975044734,
+   97.72484211260789
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 17,
+  "file": "017_Hexagon_Socket_Head_Cap_Screw_DIN_912_M3_x_0_5_x_10_Steel_4_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain:8"
+  ],
+  "product": "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain",
+  "bbox_mm": [
+   6.0234214833063495,
+   -30.976579068036564,
+   84.7248419126079,
+   11.976578784914473,
+   -25.023421766428434,
+   97.72484211260789
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 18,
+  "file": "018_Hexagon_Socket_Head_Cap_Screw_DIN_912_M3_x_0_5_x_10_Steel_4_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain:9"
+  ],
+  "product": "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain",
+  "bbox_mm": [
+   6.0234214833063495,
+   -44.97657927665286,
+   84.7248419126079,
+   11.976578784914473,
+   -39.023421975044734,
+   97.72484211260789
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 19,
+  "file": "019_Hexagon_Socket_Head_Cap_Screw_DIN_912_M3_x_0_5_x_10_Steel_4_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain:10"
+  ],
+  "product": "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain",
+  "bbox_mm": [
+   51.99999990001149,
+   -15.466891497125062,
+   16.9984213491959,
+   65.00000010001149,
+   -9.513734195516939,
+   22.951578650804024
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 20,
+  "file": "020_Hexagon_Socket_Head_Cap_Screw_DIN_912_M3_x_0_5_x_10_Steel_4_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain:11"
+  ],
+  "product": "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain",
+  "bbox_mm": [
+   51.99999990001149,
+   -50.00058057472796,
+   16.9984213491959,
+   65.00000010001149,
+   -44.04742327311983,
+   22.951578650804024
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 21,
+  "file": "021_Hexagon_Socket_Head_Cap_Screw_DIN_912_M3_x_0_5_x_10_Steel_4_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain:12"
+  ],
+  "product": "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain",
+  "bbox_mm": [
+   -65.00000010001149,
+   -15.466891497125062,
+   16.9984213491959,
+   -51.99999990001149,
+   -9.513734195516939,
+   22.951578650804024
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 22,
+  "file": "022_Hexagon_Socket_Head_Cap_Screw_DIN_912_M3_x_0_5_x_10_Steel_4_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain:13"
+  ],
+  "product": "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain",
+  "bbox_mm": [
+   -65.00000010001149,
+   -50.00058057472796,
+   16.9984213491959,
+   -51.99999990001149,
+   -44.04742327311983,
+   22.951578650804024
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 23,
+  "file": "023_Hexagon_Socket_Head_Cap_Screw_DIN_912_M3_x_0_5_x_10_Steel_4_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain:14"
+  ],
+  "product": "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain",
+  "bbox_mm": [
+   -32.976578650804,
+   -39.976578650804065,
+   8.949999899999995,
+   -27.02342134919588,
+   -34.023421349195935,
+   21.9500001
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 24,
+  "file": "024_Hexagon_Socket_Head_Cap_Screw_DIN_912_M3_x_0_5_x_10_Steel_4_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain:15"
+  ],
+  "product": "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain",
+  "bbox_mm": [
+   27.0234213491959,
+   -39.976578650804065,
+   8.949999899999995,
+   32.97657865080402,
+   -34.023421349195935,
+   21.9500001
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 25,
+  "file": "025_Hexagon_Socket_Head_Cap_Screw_DIN_912_M3_x_0_5_x_10_Steel_4_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain:16"
+  ],
+  "product": "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain",
+  "bbox_mm": [
+   14.0234216025156,
+   1.0234229287190282,
+   8.949999899999995,
+   19.976578904123727,
+   6.976580230327152,
+   21.9500001
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 26,
+  "file": "026_Hexagon_Socket_Head_Cap_Screw_DIN_912_M3_x_0_5_x_10_Steel_4_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain:17"
+  ],
+  "product": "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain",
+  "bbox_mm": [
+   -19.976578904123805,
+   1.0234229287190282,
+   8.949999899999995,
+   -14.023421602515679,
+   6.976580230327152,
+   21.9500001
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 27,
+  "file": "027_Hexagon_Socket_Head_Cap_Screw_DIN_912_M3_x_0_5_x_10_Steel_4_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain:18"
+  ],
+  "product": "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain",
+  "bbox_mm": [
+   -50.97657936605991,
+   -51.97657815906577,
+   9.949999899999995,
+   -45.02342206445178,
+   -46.02342085745764,
+   22.9500001
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 28,
+  "file": "028_Hexagon_Socket_Head_Cap_Screw_DIN_912_M3_x_0_5_x_10_Steel_4_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain:19"
+  ],
+  "product": "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain",
+  "bbox_mm": [
+   -45.91882615068611,
+   -56.77212575567137,
+   9.949999899999995,
+   -39.96566884907798,
+   -50.81896845406324,
+   22.9500001
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 29,
+  "file": "029_Hexagon_Socket_Head_Cap_Screw_DIN_912_M3_x_0_5_x_10_Steel_4_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain:20"
+  ],
+  "product": "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain",
+  "bbox_mm": [
+   45.023422064451694,
+   -51.97657815906577,
+   9.949999899999995,
+   50.97657936605982,
+   -46.02342085745764,
+   22.9500001
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 30,
+  "file": "030_Hexagon_Socket_Head_Cap_Screw_DIN_912_M3_x_0_5_x_10_Steel_4_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain:21"
+  ],
+  "product": "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain",
+  "bbox_mm": [
+   39.96566884907789,
+   -56.77212575567137,
+   9.949999899999995,
+   45.91882615068602,
+   -50.81896845406324,
+   22.9500001
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 31,
+  "file": "031_Hexagon_Socket_Head_Cap_Screw_DIN_912_M3_x_0_5_x_10_Steel_4_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain:22"
+  ],
+  "product": "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain",
+  "bbox_mm": [
+   -2.9765786508041012,
+   -20.976578919024966,
+   43.02442333648019,
+   2.976578650804022,
+   -15.02342161741684,
+   56.0244235364802
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 32,
+  "file": "032_Hexagon_Socket_Head_Cap_Screw_DIN_912_M3_x_0_5_x_10_Steel_4_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain:23"
+  ],
+  "product": "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain",
+  "bbox_mm": [
+   25.384099484289997,
+   -47.072757482336264,
+   41.72484191260779,
+   31.337256785898127,
+   -41.119600180728135,
+   54.7248421126078
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 33,
+  "file": "033_Hexagon_Socket_Head_Cap_Screw_DIN_912_M3_x_0_5_x_10_Steel_4_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain:24"
+  ],
+  "product": "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain",
+  "bbox_mm": [
+   -31.337256785898205,
+   -47.072757482336264,
+   41.72484191260779,
+   -25.384099484290076,
+   -41.119600180728135,
+   54.7248421126078
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 34,
+  "file": "034_Hexagon_Socket_Head_Cap_Screw_DIN_912_M3_x_0_5_x_10_Steel_4_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain:29"
+  ],
+  "product": "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain",
+  "bbox_mm": [
+   27.023421349196,
+   -39.976578650803965,
+   -20.7318840033195,
+   32.97657865080412,
+   -34.023421349195836,
+   -7.731883803319494
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 35,
+  "file": "035_Hexagon_Socket_Head_Cap_Screw_DIN_912_M3_x_0_5_x_25_Steel_4_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 25 Steel 4.6 Plain:2"
+  ],
+  "product": "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 25 Steel 4.6 Plain",
+  "bbox_mm": [
+   -10.976578650803999,
+   -87.97657865080406,
+   -60.0000001,
+   -5.023421349195876,
+   -82.02342134919594,
+   -31.999999899999995
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 36,
+  "file": "036_Hexagon_Socket_Head_Cap_Screw_DIN_912_M3_x_0_5_x_25_Steel_4_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 25 Steel 4.6 Plain:1"
+  ],
+  "product": "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 25 Steel 4.6 Plain",
+  "bbox_mm": [
+   5.023421349195799,
+   -87.97657865080406,
+   -60.0000001,
+   10.976578650803923,
+   -82.02342134919594,
+   -31.999999899999995
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 37,
+  "file": "037_Hexagon_Socket_Head_Cap_Screw_DIN_912_M3_x_0_5_x_10_Steel_4_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain:34"
+  ],
+  "product": "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain",
+  "bbox_mm": [
+   35.49999990000199,
+   -53.933150124115365,
+   -30.708462554124004,
+   48.500000100002,
+   -47.979992822507235,
+   -24.755305252515875
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 38,
+  "file": "038_Hexagon_Socket_Head_Cap_Screw_DIN_912_M3_x_0_5_x_10_Steel_4_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain:36"
+  ],
+  "product": "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain",
+  "bbox_mm": [
+   41.699697880735286,
+   -99.9763232324589,
+   42.023421349195615,
+   54.69969808073532,
+   -94.02316593085078,
+   47.976578650803745
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 39,
+  "file": "039_Hexagon_Socket_Head_Cap_Screw_DIN_912_M3_x_0_5_x_10_Steel_4_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain:38"
+  ],
+  "product": "Hexagon Socket Head Cap Screw DIN 912 - M3 x 0.5 x 10 Steel 4.6 Plain",
+  "bbox_mm": [
+   -54.69969808073532,
+   -99.9763232324589,
+   42.023421349195615,
+   -41.699697880735286,
+   -94.02316593085078,
+   47.976578650803745
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 40,
+  "file": "040_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain:1"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain",
+  "bbox_mm": [
+   -24.834321725135208,
+   -58.53029864776869,
+   75.60878776156882,
+   -11.834321525135193,
+   -52.577141346160545,
+   81.56194506317696
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 41,
+  "file": "041_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain:2"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain",
+  "bbox_mm": [
+   -24.83432172513541,
+   -98.53029864776869,
+   75.60878776156882,
+   -11.834321525135394,
+   -92.57714134616054,
+   81.56194506317696
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 42,
+  "file": "042_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain:3"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain",
+  "bbox_mm": [
+   -24.83432172513541,
+   -108.12275748233608,
+   56.49826336180362,
+   -11.834321525135394,
+   -102.16960018072794,
+   62.45142066341177
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 43,
+  "file": "043_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain:4"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain",
+  "bbox_mm": [
+   11.834321525135394,
+   -98.53029864776869,
+   75.60878776156882,
+   24.83432172513541,
+   -92.57714134616054,
+   81.56194506317696
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 44,
+  "file": "044_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain:5"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain",
+  "bbox_mm": [
+   11.834321525135394,
+   -108.12275748233608,
+   56.49826336180362,
+   24.83432172513541,
+   -102.16960018072794,
+   62.45142066341177
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 45,
+  "file": "045_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain:6"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain",
+  "bbox_mm": [
+   -15.899680867365731,
+   -49.356578650804074,
+   42.02342134919591,
+   -2.8996806673657303,
+   -43.40342134919593,
+   47.97657865080405
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 46,
+  "file": "046_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain:7"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain",
+  "bbox_mm": [
+   44.79969788073488,
+   -19.97632323245884,
+   42.02342134919551,
+   57.79969808073491,
+   -14.023165930850695,
+   47.97657865080365
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 47,
+  "file": "047_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain:8"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain",
+  "bbox_mm": [
+   -57.79969808073491,
+   -19.97632323245884,
+   42.02342134919551,
+   -44.79969788073488,
+   -14.023165930850695,
+   47.97657865080365
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 48,
+  "file": "048_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain:9"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain",
+  "bbox_mm": [
+   -22.73963322039269,
+   -93.97657878491457,
+   6.104562068044297,
+   -16.786475918784546,
+   -88.02342148330642,
+   19.1045622680443
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 49,
+  "file": "049_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain:10"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain",
+  "bbox_mm": [
+   -47.9765793213564,
+   -93.97657878491457,
+   6.104562068044197,
+   -42.02342201974825,
+   -88.02342148330642,
+   19.1045622680442
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 50,
+  "file": "050_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain:11"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain",
+  "bbox_mm": [
+   42.023422019748104,
+   -93.97657878491457,
+   6.104562068044297,
+   47.97657932135625,
+   -88.02342148330642,
+   19.1045622680443
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 51,
+  "file": "051_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain:12"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain",
+  "bbox_mm": [
+   16.78647591878441,
+   -93.97657878491457,
+   6.104562068044297,
+   22.739633220392555,
+   -88.02342148330642,
+   19.1045622680443
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 52,
+  "file": "052_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain:13"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain",
+  "bbox_mm": [
+   4.52342134918173,
+   -104.40874904188907,
+   -18.000000100000005,
+   10.476578650789873,
+   -98.45559174028092,
+   -4.9999999
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 53,
+  "file": "053_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain:14"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain",
+  "bbox_mm": [
+   -10.476578650789909,
+   -104.40874904188907,
+   -18.000000100000005,
+   -4.523421349181765,
+   -98.45559174028092,
+   -4.9999999
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 54,
+  "file": "054_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain:15"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain",
+  "bbox_mm": [
+   14.02342160251581,
+   1.023422928719117,
+   -16.7318840033195,
+   19.976578904123954,
+   6.976580230327262,
+   -3.7318838033194983
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 55,
+  "file": "055_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain:16"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain",
+  "bbox_mm": [
+   -32.976578650803994,
+   -39.97657865080397,
+   -16.7318840033195,
+   -27.023421349195843,
+   -34.02342134919583,
+   -3.7318838033194983
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 56,
+  "file": "056_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain:17"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain",
+  "bbox_mm": [
+   17.780005032985507,
+   -39.84272909104127,
+   -16.7318840033195,
+   23.733162334593658,
+   -33.88957178943313,
+   -3.7318838033194983
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 57,
+  "file": "057_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain:18"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain",
+  "bbox_mm": [
+   -23.74340020927049,
+   -39.84826676123997,
+   -16.7318840033195,
+   -17.790242907662346,
+   -33.895109459631826,
+   -3.7318838033194983
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 58,
+  "file": "058_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain:19"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain",
+  "bbox_mm": [
+   -19.97657890412379,
+   1.0234229287190273,
+   -16.7318840033195,
+   -14.023421602515647,
+   6.976580230327173,
+   -3.7318838033194983
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 59,
+  "file": "059_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain:20"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain",
+  "bbox_mm": [
+   -13.57924537525499,
+   -58.23021007849457,
+   -16.7318840033195,
+   -7.626088073646845,
+   -52.27705277688643,
+   -3.7318838033194983
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 60,
+  "file": "060_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 16 Steel Grade 2 Plain:2"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 16 Steel Grade 2 Plain",
+  "bbox_mm": [
+   -7.476578177070801,
+   -78.22939648974275,
+   -16.731884003319504,
+   -1.5234208754626766,
+   -72.27623918813464,
+   2.2681161966805026
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 61,
+  "file": "061_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 16 Steel Grade 2 Plain:1"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 16 Steel Grade 2 Plain",
+  "bbox_mm": [
+   1.5234219844166301,
+   -78.22819622612306,
+   -16.731884003319504,
+   7.476579286024754,
+   -72.27503892451494,
+   2.2681161966805026
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 62,
+  "file": "062_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain:31"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain",
+  "bbox_mm": [
+   5.02342134919622,
+   -87.97657865080417,
+   -20.7318840033195,
+   10.976578650804365,
+   -82.02342134919603,
+   -7.731883803319496
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 63,
+  "file": "063_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain:32"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain",
+  "bbox_mm": [
+   -10.976578650803694,
+   -87.97657865080409,
+   -21.50000009999981,
+   -5.023421349195549,
+   -82.02342134919594,
+   -8.499999899999796
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 64,
+  "file": "064_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain:26"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain",
+  "bbox_mm": [
+   31.65154223958658,
+   -89.03657425527213,
+   -12.73188400331954,
+   37.577523352556625,
+   -83.11059314230211,
+   0.2681161966804628
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 65,
+  "file": "065_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain:27"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain",
+  "bbox_mm": [
+   36.21303031143498,
+   -68.50750153582652,
+   -12.73188400331954,
+   42.13901142440503,
+   -62.581520422856485,
+   0.2681161966804628
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 66,
+  "file": "066_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain:28"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain",
+  "bbox_mm": [
+   -41.149990031324144,
+   -70.05469477374585,
+   -12.73188400331954,
+   -35.19773638410705,
+   -64.10244112652877,
+   0.26811619668046277
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 67,
+  "file": "067_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain:29"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain",
+  "bbox_mm": [
+   -34.99943917230014,
+   -90.16490920026206,
+   -12.73188400331954,
+   -29.04718552508305,
+   -84.21265555304498,
+   0.26811619668046277
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 68,
+  "file": "068_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain:30"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain",
+  "bbox_mm": [
+   -13.979245345227872,
+   -58.230263397072896,
+   -12.23188400331949,
+   -8.02608809655993,
+   -52.27710614840495,
+   0.7681161966805126
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 69,
+  "file": "069_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 16 Steel Grade 2 Plain:3"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 16 Steel Grade 2 Plain",
+  "bbox_mm": [
+   -33.9765786508041,
+   -99.97657865080406,
+   22.099999899999897,
+   -28.023421349195978,
+   -94.02342134919594,
+   41.1000000999999
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 70,
+  "file": "070_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 16 Steel Grade 2 Plain:4"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 16 Steel Grade 2 Plain",
+  "bbox_mm": [
+   28.0234213491959,
+   -99.97657865080406,
+   22.099999899999897,
+   33.97657865080402,
+   -94.02342134919594,
+   41.1000000999999
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 71,
+  "file": "071_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain:33"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain",
+  "bbox_mm": [
+   -31.33725678589819,
+   -47.07275748233627,
+   12.9999999,
+   -25.384099484290047,
+   -41.11960018072813,
+   26.000000100000005
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 72,
+  "file": "072_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain:34"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain",
+  "bbox_mm": [
+   -2.9765786508040897,
+   -20.976578919024973,
+   12.9999999,
+   2.976578650804055,
+   -15.02342161741683,
+   26.000000100000005
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 73,
+  "file": "073_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain:35"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain",
+  "bbox_mm": [
+   -31.33725678589819,
+   -47.07275748233627,
+   12.9999999,
+   -25.384099484290047,
+   -41.11960018072813,
+   26.000000100000005
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 74,
+  "file": "074_mid_mount_1.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "2 Axis Animitronic Neck:1",
+   "mid mount:1"
+  ],
+  "product": "mid mount",
+  "bbox_mm": [
+   -31.05195268391316,
+   -8.440000615058944,
+   -87.73971269678441,
+   30.463704903016403,
+   51.57565697187054,
+   -32.9250652366315
+  ],
+  "color": [
+   0.01,
+   0.01,
+   0.01
+  ]
+ },
+ {
+  "index": 75,
+  "file": "075_Upper_mount_1.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "2 Axis Animitronic Neck:1",
+   "Upper mount:1"
+  ],
+  "product": "Upper mount",
+  "bbox_mm": [
+   -34.750000100000044,
+   -8.43217192159422,
+   -65.23188400331951,
+   30.250000099999983,
+   51.56782827840579,
+   -17.73188380331948
+  ],
+  "color": [
+   0.01,
+   0.01,
+   0.01
+  ]
+ },
+ {
+  "index": 76,
+  "file": "076_Stand_1.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Base:1",
+   "Stand:1"
+  ],
+  "product": "Stand",
+  "bbox_mm": [
+   -79.58094493064881,
+   -73.24181105538891,
+   -142.63188400332032,
+   61.45587620955147,
+   74.39391784019038,
+   -105.63188380331991
+  ],
+  "color": [
+   0.01,
+   0.01,
+   0.01
+  ]
+ },
+ {
+  "index": 77,
+  "file": "077_Jaw_Plate_3_1.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Jaw Plate 3:1"
+  ],
+  "product": "Jaw Plate 3",
+  "bbox_mm": [
+   -42.50000010006807,
+   -106.43217049108273,
+   -37.7318840033195,
+   42.50000010002146,
+   41.30430018246682,
+   -12.731883803310469
+  ],
+  "color": [
+   0.01,
+   0.01,
+   0.01
+  ]
+ },
+ {
+  "index": 78,
+  "file": "078_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 16 Steel Grade 2 Plain:5"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 16 Steel Grade 2 Plain",
+  "bbox_mm": [
+   -17.976578650804065,
+   18.591249527601697,
+   -26.2318840033196,
+   -12.023421349195939,
+   24.544406829209827,
+   -7.231883803319595
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 79,
+  "file": "079_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 16 Steel Grade 2 Plain:6"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 16 Steel Grade 2 Plain",
+  "bbox_mm": [
+   12.023421349195939,
+   18.591249527601697,
+   -26.2318840033196,
+   17.976578650804065,
+   24.544406829209827,
+   -7.231883803319595
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 80,
+  "file": "080_eyeball_link4_1.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "eyes5:1",
+   "Eyes4:1",
+   "eye_top_assembly:1",
+   "eyeball_link4:1"
+  ],
+  "product": "eyeball_link4",
+  "bbox_mm": [
+   -37.89591676595682,
+   -101.90000009999959,
+   32.69999989999988,
+   -24.095916565957452,
+   -77.14999990000003,
+   35.90000009999989
+  ],
+  "color": [
+   0.01,
+   0.01,
+   0.01
+  ]
+ },
+ {
+  "index": 81,
+  "file": "081_eye_top_connect4_1_0.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "eyes5:1",
+   "Eyes4:1",
+   "eye_top_assembly:1",
+   "eye_top_connect4:1#0"
+  ],
+  "product": "eye_top_connect4",
+  "bbox_mm": [
+   -35.99999996504797,
+   -87.0003222944742,
+   35.899999899999884,
+   35.99999996504783,
+   -67.99999989999999,
+   39.1000000999999
+  ],
+  "color": null
+ },
+ {
+  "index": 82,
+  "file": "082_eye_top_connect4_1_1.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "eyes5:1",
+   "Eyes4:1",
+   "eye_top_assembly:1",
+   "eye_top_connect4:1#1"
+  ],
+  "product": "eye_top_connect4",
+  "bbox_mm": [
+   -5.000000100000073,
+   -101.5000001,
+   39.099999899999894,
+   5.000000099999928,
+   -76.9999999,
+   42.1000000999999
+  ],
+  "color": null
+ },
+ {
+  "index": 83,
+  "file": "083_eyeball_link4_2.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "eyes5:1",
+   "Eyes4:1",
+   "eye_top_assembly:1",
+   "eyeball_link4:2"
+  ],
+  "product": "eyeball_link4",
+  "bbox_mm": [
+   24.104083234043184,
+   -101.90000009999956,
+   32.6999998999999,
+   37.90408343404255,
+   -77.1499999,
+   35.900000099999914
+  ],
+  "color": [
+   0.01,
+   0.01,
+   0.01
+  ]
+ },
+ {
+  "index": 84,
+  "file": "084_eyeball4_1_0.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "eyes5:1",
+   "Eyes4:1",
+   "eye_top_assembly:1",
+   "eyeball4:1#0"
+  ],
+  "product": "eyeball4",
+  "bbox_mm": [
+   24.999999899999917,
+   -108.00000009999998,
+   23.98001493498718,
+   37.06085593639309,
+   -93.99999989999998,
+   36.019985065012634
+  ],
+  "color": null
+ },
+ {
+  "index": 85,
+  "file": "085_eyeball4_1_1.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "eyes5:1",
+   "Eyes4:1",
+   "eye_top_assembly:1",
+   "eyeball4:1#1"
+  ],
+  "product": "eyeball4",
+  "bbox_mm": [
+   18.99999989999994,
+   -109.00000009999998,
+   17.999999899999906,
+   43.000000099999944,
+   -84.99999989999999,
+   41.61895013862221
+  ],
+  "color": null
+ },
+ {
+  "index": 86,
+  "file": "086_eyeball4_2_0.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "eyes5:1",
+   "Eyes4:1",
+   "eye_top_assembly:1",
+   "eyeball4:2#0"
+  ],
+  "product": "eyeball4",
+  "bbox_mm": [
+   -37.000000100000065,
+   -108.00000010000001,
+   23.98001493498716,
+   -24.939144063606886,
+   -93.99999990000002,
+   36.01998506501261
+  ],
+  "color": null
+ },
+ {
+  "index": 87,
+  "file": "087_eyeball4_2_1.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "eyes5:1",
+   "Eyes4:1",
+   "eye_top_assembly:1",
+   "eyeball4:2#1"
+  ],
+  "product": "eyeball4",
+  "bbox_mm": [
+   -43.00000010000006,
+   -109.00000010000001,
+   17.999999899999885,
+   -18.99999990000006,
+   -84.99999990000002,
+   41.61895013862219
+  ],
+  "color": null
+ },
+ {
+  "index": 88,
+  "file": "088_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "eyes5:1",
+   "Eyes4:1",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 6 Steel Grade 2 Plain:1"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 6 Steel Grade 2 Plain",
+  "bbox_mm": [
+   28.02342134919588,
+   -84.97657865080402,
+   31.69999989999991,
+   33.97657865080394,
+   -79.02342134919596,
+   40.70000009999991
+  ],
+  "color": [
+   0.01,
+   0.01,
+   0.01
+  ]
+ },
+ {
+  "index": 89,
+  "file": "089_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "eyes5:1",
+   "Eyes4:1",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 6 Steel Grade 2 Plain:2"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 6 Steel Grade 2 Plain",
+  "bbox_mm": [
+   -33.97657865080412,
+   -84.97657865080404,
+   31.699999899999888,
+   -28.023421349196063,
+   -79.02342134919598,
+   40.70000009999989
+  ],
+  "color": [
+   0.01,
+   0.01,
+   0.01
+  ]
+ },
+ {
+  "index": 90,
+  "file": "090_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "eyes5:1",
+   "Eyes4:1",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 6 Steel Grade 2 Plain:3"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 6 Steel Grade 2 Plain",
+  "bbox_mm": [
+   -2.976578650804079,
+   -84.97657865080403,
+   34.8999998999999,
+   2.9765786508039787,
+   -79.02342134919597,
+   43.90000009999991
+  ],
+  "color": [
+   0.01,
+   0.01,
+   0.01
+  ]
+ },
+ {
+  "index": 91,
+  "file": "091_0_1_1_31_0.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "eyes5:1",
+   "Eyes4:1",
+   "=>[0:1:1:31]#0"
+  ],
+  "product": "COMPOUND",
+  "bbox_mm": [
+   -34.00044135653197,
+   -107.75035301004567,
+   24.19964698995422,
+   34.0003530100457,
+   -67.9996469899543,
+   48.000353010045565
+  ],
+  "color": null
+ },
+ {
+  "index": 92,
+  "file": "092_0_1_1_31_1.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "eyes5:1",
+   "Eyes4:1",
+   "=>[0:1:1:31]#1"
+  ],
+  "product": "COMPOUND",
+  "bbox_mm": [
+   -52.00035301004589,
+   -102.34998218839877,
+   11.999646930349607,
+   -9.999646989954371,
+   -44.99964643861142,
+   35.00035301004557
+  ],
+  "color": null
+ },
+ {
+  "index": 93,
+  "file": "093_0_1_1_31_2.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "eyes5:1",
+   "Eyes4:1",
+   "=>[0:1:1:31]#2"
+  ],
+  "product": "COMPOUND",
+  "bbox_mm": [
+   9.999646989954234,
+   -102.34998218839877,
+   11.999646930349641,
+   52.000353010045764,
+   -44.99964643861142,
+   35.00035301004558
+  ],
+  "color": null
+ },
+ {
+  "index": 94,
+  "file": "094_eyelid4_1_0.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "eyes5:1",
+   "eyelid4:1#0"
+  ],
+  "product": "eyelid4",
+  "bbox_mm": [
+   -51.69969808073536,
+   -99.99974468165492,
+   41.99999989999969,
+   -48.69969788073488,
+   -13.999744481654895,
+   48.00000009999974
+  ],
+  "color": null
+ },
+ {
+  "index": 95,
+  "file": "095_eyelid4_1_1.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "eyes5:1",
+   "eyelid4:1#1"
+  ],
+  "product": "eyelid4",
+  "bbox_mm": [
+   -54.79969808073494,
+   -21.499744681654896,
+   25.499999899999672,
+   -51.69969788073474,
+   -12.499744481654878,
+   48.0000000999997
+  ],
+  "color": null
+ },
+ {
+  "index": 96,
+  "file": "096_eyelid4_1_2.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "eyes5:1",
+   "eyelid4:1#2"
+  ],
+  "product": "eyelid4",
+  "bbox_mm": [
+   -48.699698080735374,
+   -112.05646529115438,
+   25.49999989999973,
+   -13.699697880735142,
+   -92.49974448165491,
+   49.50000009999976
+  ],
+  "color": null
+ },
+ {
+  "index": 97,
+  "file": "097_eyelid4_v6_Mirror_1_0.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "eyes5:1",
+   "eyelid4 v6(Mirror):1#0"
+  ],
+  "product": "eyelid4 v6(Mirror)",
+  "bbox_mm": [
+   48.99999989999948,
+   -100.00000010000002,
+   41.99999989999989,
+   52.00000009999993,
+   -13.9999999,
+   48.000000099999916
+  ],
+  "color": null
+ },
+ {
+  "index": 98,
+  "file": "098_eyelid4_v6_Mirror_1_1.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "eyes5:1",
+   "eyelid4 v6(Mirror):1#1"
+  ],
+  "product": "eyelid4 v6(Mirror)",
+  "bbox_mm": [
+   51.99999989999947,
+   -21.5000001,
+   25.4999998999999,
+   55.100000099999534,
+   -12.499999899999983,
+   48.0000000999999
+  ],
+  "color": null
+ },
+ {
+  "index": 99,
+  "file": "099_eyelid4_v6_Mirror_1_2.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "eyes5:1",
+   "eyelid4 v6(Mirror):1#2"
+  ],
+  "product": "eyelid4 v6(Mirror)",
+  "bbox_mm": [
+   13.999999899999898,
+   -112.05672070949949,
+   25.499999899999896,
+   49.00000009999995,
+   -92.49999990000002,
+   49.5000000999999
+  ],
+  "color": null
+ },
+ {
+  "index": 100,
+  "file": "100_0_1_1_34_0.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "eyes5:1",
+   "=>[0:1:1:34]#0"
+  ],
+  "product": "COMPOUND",
+  "bbox_mm": [
+   -60.00000010001151,
+   -57.13000010000002,
+   15.9999999,
+   60.000000099999994,
+   12.870000099984203,
+   36.0500001
+  ],
+  "color": null
+ },
+ {
+  "index": 101,
+  "file": "101_0_1_1_34_1.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "eyes5:1",
+   "=>[0:1:1:34]#1"
+  ],
+  "product": "COMPOUND",
+  "bbox_mm": [
+   -8.999680867365738,
+   -50.380000100000004,
+   25.9999999,
+   -5.899680667365739,
+   -42.3799999,
+   48.0000001
+  ],
+  "color": null
+ },
+ {
+  "index": 102,
+  "file": "102_0_1_1_34_2.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "eyes5:1",
+   "=>[0:1:1:34]#2"
+  ],
+  "product": "COMPOUND",
+  "bbox_mm": [
+   -11.99968086736571,
+   -99.99974468165489,
+   41.99999989999981,
+   -8.99968066736574,
+   -43.37999990000534,
+   66.0000005917383
+  ],
+  "color": null
+ },
+ {
+  "index": 103,
+  "file": "103_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain:36"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain",
+  "bbox_mm": [
+   -29.0411122753671,
+   -68.06285200156547,
+   -26.26703218302699,
+   -16.041112075367096,
+   -62.10969469995733,
+   -20.313874881418847
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 104,
+  "file": "104_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain:37"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain",
+  "bbox_mm": [
+   -29.0411122753671,
+   -68.06285200156547,
+   -35.1498929252209,
+   -16.041112075367096,
+   -62.10969469995733,
+   -29.196735623612753
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 105,
+  "file": "105_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain:38"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain",
+  "bbox_mm": [
+   -29.0411122753671,
+   -20.333150124115477,
+   -35.70846247961819,
+   -16.041112075367096,
+   -14.37999282250733,
+   -29.755305178010047
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 106,
+  "file": "106_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain:39"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain",
+  "bbox_mm": [
+   -29.0411122753671,
+   -20.333150124115477,
+   -25.70846255412399,
+   -16.041112075367096,
+   -14.37999282250733,
+   -19.755305252515846
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 107,
+  "file": "107_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain:40"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain",
+  "bbox_mm": [
+   0.979297458747494,
+   32.9912495276018,
+   -117.13188400332001,
+   6.932454760355639,
+   38.944406829209946,
+   -104.13188380332001
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 108,
+  "file": "108_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain:41"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain",
+  "bbox_mm": [
+   0.9792974587475135,
+   -16.0087504723983,
+   -117.13188400332,
+   6.932454760355658,
+   -10.055593170790155,
+   -104.13188380332001
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 109,
+  "file": "109_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain:42"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain",
+  "bbox_mm": [
+   -9.020702541252536,
+   -16.0087504723983,
+   -117.13188400332001,
+   -3.067545239644392,
+   -10.055593170790155,
+   -104.13188380332001
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 110,
+  "file": "110_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain:43"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain",
+  "bbox_mm": [
+   -9.020702541252566,
+   32.9912495276017,
+   -117.13188400331899,
+   -3.067545239644421,
+   38.944406829209846,
+   -104.131883803319
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 111,
+  "file": "111_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain:44"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain",
+  "bbox_mm": [
+   -14.044123990448403,
+   2.528803687087788,
+   -83.28562702039898,
+   -1.044123790448396,
+   8.481960988695933,
+   -77.33246971879083
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 112,
+  "file": "112_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain:45"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain",
+  "bbox_mm": [
+   -14.044123990448304,
+   30.105968153363108,
+   -41.56632693039266,
+   -1.0441237904482965,
+   36.05912545497125,
+   -35.61316962878452
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 113,
+  "file": "113_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain:46"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain",
+  "bbox_mm": [
+   -14.044123990448403,
+   -4.542264124777642,
+   -76.21455920853357,
+   -1.044123790448396,
+   1.4108931768305033,
+   -70.26140190692543
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 114,
+  "file": "114_Broached_Hexagon_Socket_Head_Cap_Screw_ANSI_B18_3_1M_M3x0_5_.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain:47"
+  ],
+  "product": "Broached Hexagon Socket Head Cap Screw ANSI B18.3.1M - M3x0.5 x 10 Steel Grade 2 Plain",
+  "bbox_mm": [
+   -14.044123990448304,
+   37.177035965228505,
+   -48.63739474225817,
+   -1.0441237904482965,
+   43.13019326683665,
+   -42.68423744065002
+  ],
+  "color": [
+   0.352,
+   0.352,
+   0.352
+  ]
+ },
+ {
+  "index": 115,
+  "file": "115_0_1_1_35_0.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "=>[0:1:1:35]#0"
+  ],
+  "product": "COMPOUND",
+  "bbox_mm": [
+   -37.73432172513533,
+   -71.19617893153239,
+   48.72484191260768,
+   37.73432172513533,
+   -14.0961787315324,
+   91.724842112608
+  ],
+  "color": null
+ },
+ {
+  "index": 116,
+  "file": "116_0_1_1_35_1.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "=>[0:1:1:35]#1"
+  ],
+  "product": "COMPOUND",
+  "bbox_mm": [
+   -18.4343217251355,
+   -98.5537200969646,
+   75.58536631237291,
+   -14.834321525135184,
+   -52.5537198969647,
+   81.5853665123729
+  ],
+  "color": null
+ },
+ {
+  "index": 117,
+  "file": "117_0_1_1_35_2.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "=>[0:1:1:35]#2"
+  ],
+  "product": "COMPOUND",
+  "bbox_mm": [
+   -18.434321725135426,
+   -114.64617893153199,
+   54.974841912607694,
+   -14.834321525135177,
+   -60.646178731532295,
+   63.9748421126077
+  ],
+  "color": null
+ },
+ {
+  "index": 118,
+  "file": "118_0_1_1_35_3.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "=>[0:1:1:35]#3"
+  ],
+  "product": "COMPOUND",
+  "bbox_mm": [
+   -47.19528309307411,
+   -127.56362878653762,
+   48.99009194058418,
+   -18.424412835562446,
+   -92.54381120739197,
+   81.59527520194554
+  ],
+  "color": null
+ },
+ {
+  "index": 119,
+  "file": "119_0_1_1_35_4.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "=>[0:1:1:35]#4"
+  ],
+  "product": "COMPOUND",
+  "bbox_mm": [
+   14.834321525135177,
+   -114.64617893153199,
+   54.974841912607694,
+   18.434321725135426,
+   -60.646178731532295,
+   63.9748421126077
+  ],
+  "color": null
+ },
+ {
+  "index": 120,
+  "file": "120_0_1_1_35_5.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "=>[0:1:1:35]#5"
+  ],
+  "product": "COMPOUND",
+  "bbox_mm": [
+   14.834321525135183,
+   -98.5537200969646,
+   75.58536631237291,
+   18.4343217251355,
+   -52.5537198969647,
+   81.5853665123729
+  ],
+  "color": null
+ },
+ {
+  "index": 121,
+  "file": "121_0_1_1_35_6.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "=>[0:1:1:35]#6"
+  ],
+  "product": "COMPOUND",
+  "bbox_mm": [
+   18.424412835562446,
+   -127.56362878653762,
+   48.99009194058418,
+   47.19528309307411,
+   -92.54381120739197,
+   81.59527520194553
+  ],
+  "color": null
+ },
+ {
+  "index": 122,
+  "file": "122_0_1_1_35_7.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "=>[0:1:1:35]#7"
+  ],
+  "product": "COMPOUND",
+  "bbox_mm": [
+   25.3606780350941,
+   -47.0961789315322,
+   23.949999899999998,
+   31.360678235094102,
+   -41.0961787315322,
+   48.7250001
+  ],
+  "color": null
+ },
+ {
+  "index": 123,
+  "file": "123_0_1_1_35_8.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "=>[0:1:1:35]#8"
+  ],
+  "product": "COMPOUND",
+  "bbox_mm": [
+   -3.0000001,
+   -21.000000368220903,
+   23.949999899999998,
+   3.0000001000000003,
+   -15.000000168220902,
+   48.7250001
+  ],
+  "color": null
+ },
+ {
+  "index": 124,
+  "file": "124_0_1_1_35_9.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "=>[0:1:1:35]#9"
+  ],
+  "product": "COMPOUND",
+  "bbox_mm": [
+   -31.360678235094102,
+   -47.0961789315322,
+   23.949999899999998,
+   -25.3606780350941,
+   -41.0961787315322,
+   48.7250001
+  ],
+  "color": null
+ },
+ {
+  "index": 125,
+  "file": "125_0_1_1_35_10.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "=>[0:1:1:35]#10"
+  ],
+  "product": "COMPOUND",
+  "bbox_mm": [
+   -20.000000353319702,
+   1.0000014795230998,
+   -12.7318840033195,
+   -14.000000153319702,
+   7.000001679523101,
+   16.0001161966805
+  ],
+  "color": null
+ },
+ {
+  "index": 126,
+  "file": "126_0_1_1_35_11.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "=>[0:1:1:35]#11"
+  ],
+  "product": "COMPOUND",
+  "bbox_mm": [
+   14.0000001533199,
+   1.0000014795231895,
+   -12.7318840033195,
+   20.0000003533199,
+   7.000001679523191,
+   16.0001161966805
+  ],
+  "color": null
+ },
+ {
+  "index": 127,
+  "file": "127_0_1_1_35_12.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "=>[0:1:1:35]#12"
+  ],
+  "product": "COMPOUND",
+  "bbox_mm": [
+   -33.0000000999999,
+   -40.0000000999999,
+   -12.7318840033195,
+   -26.9999998999999,
+   -33.9999998999999,
+   16.0001161966805
+  ],
+  "color": null
+ },
+ {
+  "index": 128,
+  "file": "128_0_1_1_35_13.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "=>[0:1:1:35]#13"
+  ],
+  "product": "COMPOUND",
+  "bbox_mm": [
+   26.9999999000001,
+   -40.0000000999999,
+   -12.7318840033195,
+   33.0000001000001,
+   -33.9999998999999,
+   16.0001161966805
+  ],
+  "color": null
+ },
+ {
+  "index": 129,
+  "file": "129_0_1_1_35_14.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "=>[0:1:1:35]#14"
+  ],
+  "product": "COMPOUND",
+  "bbox_mm": [
+   -87.5700972397574,
+   -90.62055216093222,
+   -16.50581425515825,
+   -54.995753971801946,
+   0.0042460282095461216,
+   56.72924602820955
+  ],
+  "color": null
+ },
+ {
+  "index": 130,
+  "file": "130_0_1_1_35_15.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "=>[0:1:1:35]#15"
+  ],
+  "product": "COMPOUND",
+  "bbox_mm": [
+   -69.04159878086944,
+   -90.0000001,
+   56.724841912607836,
+   -40.734321525135044,
+   1.0000004796163466e-07,
+   91.72484211260793
+  ],
+  "color": null
+ },
+ {
+  "index": 131,
+  "file": "131_0_1_1_35_16.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "=>[0:1:1:35]#16"
+  ],
+  "product": "COMPOUND",
+  "bbox_mm": [
+   -59.113290586891964,
+   -123.05508600593971,
+   -52.00000010000023,
+   59.113290586891964,
+   -40.8294888665887,
+   -16.9999999
+  ],
+  "color": null
+ },
+ {
+  "index": 132,
+  "file": "132_0_1_1_35_17.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "=>[0:1:1:35]#17"
+  ],
+  "product": "COMPOUND",
+  "bbox_mm": [
+   -54.77611450337817,
+   -98.78026959708778,
+   91.71619334396757,
+   54.77611450337817,
+   0.008648668640280395,
+   118.30716971051035
+  ],
+  "color": null
+ },
+ {
+  "index": 133,
+  "file": "133_0_1_1_35_18.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "=>[0:1:1:35]#18"
+  ],
+  "product": "COMPOUND",
+  "bbox_mm": [
+   -52.239506937101964,
+   -115.86294482019221,
+   -74.85205958154461,
+   52.239506937101964,
+   -40.8216371487165,
+   -51.99214818212705
+  ],
+  "color": null
+ },
+ {
+  "index": 134,
+  "file": "134_0_1_1_35_19.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "=>[0:1:1:35]#19"
+  ],
+  "product": "COMPOUND",
+  "bbox_mm": [
+   40.734321525135044,
+   -90.0000001,
+   56.724841912607836,
+   69.04159878086944,
+   1.0000004796163466e-07,
+   91.72484211260793
+  ],
+  "color": null
+ },
+ {
+  "index": 135,
+  "file": "135_0_1_1_35_20.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "=>[0:1:1:35]#20"
+  ],
+  "product": "COMPOUND",
+  "bbox_mm": [
+   -60.00997447284193,
+   -126.68996899817171,
+   12.74851825394367,
+   10.00997447286754,
+   -87.35181110222368,
+   91.7348164854627
+  ],
+  "color": null
+ },
+ {
+  "index": 136,
+  "file": "136_0_1_1_35_21.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "=>[0:1:1:35]#21"
+  ],
+  "product": "COMPOUND",
+  "bbox_mm": [
+   54.995753971801946,
+   -90.62055216093222,
+   -16.50581425515825,
+   87.5700972397574,
+   0.0042460282095461216,
+   56.72924602820955
+  ],
+  "color": null
+ },
+ {
+  "index": 137,
+  "file": "137_0_1_1_35_22.stl",
+  "path": [
+   "Hayley-Head-shell",
+   "=>[0:1:1:35]#22"
+  ],
+  "product": "COMPOUND",
+  "bbox_mm": [
+   -52.00000010876387,
+   -134.46132669912137,
+   -12.732000100000276,
+   52.00000010877657,
+   -86.9999999000001,
+   16.105000099999913
+  ],
+  "color": null
+ }
+]
